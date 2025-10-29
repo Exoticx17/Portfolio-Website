@@ -1,0 +1,9 @@
+CREATE TABLE experiences ( 
+    id SERIAL PRIMARY KEY,
+    title VARCHAR(255) NOT NULL,
+    mainDescription TEXT NOT NULL,
+    briefDescription TEXT NOT NULL,
+    imageID VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

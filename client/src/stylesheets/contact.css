@@ -1,0 +1,283 @@
+.cNavbar {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid black;
+}
+
+.cnbName {
+    font-size: 22px;
+    font-weight: bold;
+    color: #156c8a;
+    margin-left: 150px;
+}
+
+.cnbPitch {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 575px;
+}
+
+.cnbResume {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 50px;
+}
+
+.cnbProjects {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 50px;
+}
+
+.cnbContactButton {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 375px;
+    height: 40px;
+    width: 150px;
+    border: 2px solid #156c8a;
+    border-radius: 8px;
+    background-color: #ffff;
+}
+
+.cnbName:hover, .cnbPitch:hover, .cnbResume:hover, .cnbProjects:hover, .cnbContactButton:hover {
+    opacity: .7;
+    cursor: pointer;
+}
+
+.ctopinfo {
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+}
+
+.rmystory {
+    display: flex;
+}
+
+.cflex {
+    display: flex;
+    margin-top: 0px;
+    margin-left: 75px;
+    margin-bottom: 0px;
+}
+
+.cconnect {
+    font-size: 50px;
+}
+
+.cblue {
+    font-size: 50px;
+    margin-left: 20px;
+    color: #156c8a;
+}
+
+.cmessage {
+    margin-top: -35px;
+    margin-left: 75px;
+    font-weight: normal;
+    font-size: 20px;
+    color: #303030;
+}
+
+.cbottominfo {
+    background-color: #f2f2f2;
+    height: 575px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cFooter {
+    display: flex;
+    height: 95px;
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-bottom: -15px;
+}
+
+.bcicons {
+    height: 75px
+}
+
+.bcName {
+    color: #303030;
+    font-size: 18px;
+    margin-bottom: 0px;
+}
+
+.bcEmail {
+    color: #797979;
+    font-size: 18px;
+    margin-top: 0px;
+}
+
+.bcfootmiddle {
+    margin-left: 435px;
+    margin-right: 435px;
+    color: #797979;
+    font-size: 15px;
+}
+
+.cMessageSend {
+    height: 500px;
+    width: 750px;
+    margin-top: 35px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 8px; 
+    border: none;
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.csend {
+    margin-top: 25px;
+    margin-left: 25px;
+    font-size: 22px;
+}
+
+.cform {
+    display: flex;
+    flex-direction: column;
+}
+
+.cFullName {
+    margin-top: 15px;
+    margin-left: 15px;
+    width: 710px;
+    height: 50px;
+    border: 1px solid #797979;
+    border-radius: 4px;
+    padding-left: 5px;
+    color: #797979;
+    font-size: 15px;
+}
+
+.cEmail {
+    margin-top: 25px;
+    margin-left: 15px;
+    width: 710px;
+    height: 50px;
+    border: 1px solid #797979;
+    border-radius: 4px;
+    padding-left: 5px;
+    color: #797979;
+    font-size: 15px;
+}
+
+.cObject {
+    margin-top: 25px;
+    margin-left: 15px;
+    width: 710px;
+    height: 50px;
+    border: 1px solid #797979;
+    border-radius: 4px;
+    padding-left: 5px;
+    color: #797979;
+    font-size: 15px;
+}
+
+.cMessage {
+    margin-top: 25px;
+    margin-left: 15px;
+    width: 710px;
+    height: 50px;
+    border: 1px solid #797979;
+    border-radius: 4px;
+    padding-left: 5px;
+    color: #797979;
+    font-size: 15px;
+}
+
+.cSubmit {
+    margin-top: 35px;
+    margin-left: 15px;
+    width: 720px;
+    height: 50px;
+    border: 1px solid #797979;
+    border-radius: 4px;
+    padding-left: 5px;
+    color: #ffff;
+    font-size: 15px;
+    background-color: #156c8a;
+}
+
+.cSubmit:hover {
+    opacity: .7;
+    cursor: pointer;
+}
+
+.cmessageInfo {
+    height: 500px;
+    width: 750px;
+    margin-left: 100px;
+    margin-top: 35px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 8px; 
+    border: none;
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.cdirect {
+    margin-top: 25px;
+    margin-left: 25px;
+    font-size: 22px;
+}
+
+.flex1, .flex2, .flex3 {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    margin-bottom: 25px;
+}
+
+.cPhoto {
+    height: 50px;
+    margin-left: 25px;
+}
+
+.cverticalFlex {
+    display: flex;
+    flex-direction: column;
+}
+
+.cpemail, .cphone, .cplocaition {
+    font-size: 17px;
+    margin-left: 25px;
+    margin-top: 15px;
+    margin-bottom: 0px;
+}
+
+.cpaemail, .cpaphone, .cpalocaition {
+    margin-top: 0px;
+    margin-left: 25px;
+    font-size: 16px;
+    color: #797979;
+}
+
+.cLConnect {
+    margin-top: 45px;
+    margin-left: 25px;
+    font-size: 22px;
+}
+
+.cLIcons {
+    height: 75px;
+    margin-left: 25px;
+    margin-top: -5px;
+}
+
+.cHR {
+    color: #797979;
+    margin-left: 25px;
+    width: 700px;
+}

@@ -1,0 +1,253 @@
+.rNavbar {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid black;
+}
+
+.rnbName {
+    font-size: 22px;
+    font-weight: bold;
+    color: #156c8a;
+    margin-left: 150px;
+}
+
+.rnbPitch {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 575px;
+}
+
+.rnbResume {
+    font-size: 22px;
+    height: 33px;
+    width: 95px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: #bfe7f5;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 50px;
+    color: #063f52;
+    border: none;
+    border-radius: 4px;
+}
+
+.rnbProjects {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 50px;
+}
+
+.rnbContactButton {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 375px;
+    height: 40px;
+    width: 150px;
+    border: 2px solid #156c8a;
+    border-radius: 8px;
+    background-color: #ffff;
+}
+
+.rnbName:hover, .rnbPitch:hover, .rnbResume:hover, .rnbProjects:hover, .rnbContactButton:hover {
+    opacity: .7;
+    cursor: pointer;
+}
+
+.rtopinfo {
+    display: flex;
+}
+
+.rtleft {
+    display: flex;
+    flex-direction: column;
+}
+
+.rmystory {
+    margin-left: 75px;
+    margin-top: 100px;
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 0px;
+}
+
+.rstorydes {
+    margin-left: 75px;
+    margin-top: 25px;
+    font-weight: normal;
+    font-size: 20px;
+    color: #303030;
+}
+
+.rsemiVector {
+    width: 125px;
+    margin-left: 75px;
+    margin-top: 45px;
+}
+
+.rBigFileVector {
+    margin-top: 29px;
+    height: 285px;
+    right: 0;
+    position: absolute;
+}
+
+.rbottominfo {
+    background-color: #f2f2f2;
+    min-height: 400px;
+    padding-top: 5px;
+    margin-top: 0px;
+    padding-bottom: 43px;
+}
+
+.rTTime {
+    color: #303030;
+    font-size: 18px;
+    margin-left: 75px;
+    margin-top: 15px;
+}
+
+.rSkills {
+    color: #303030;
+    font-size: 18px;
+    margin-left: 75px;
+    margin-top: 15px;
+}
+
+.rflex {
+    display: flex;
+    position: relative;
+}
+
+.vertFlex {
+    display: flex;
+    flex-direction: column;
+}
+
+.flexWrap {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 75px;
+    margin-top: -15px;
+}
+
+.rTimeCards {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.rTopicCard {
+    min-height: 120px;
+    width: 565px;
+    margin-left: 55px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 8px; 
+    border: none;
+    margin-bottom: 35px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: -15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.rCardImage {
+    height: 85px;
+    margin-left: 15px;
+}
+
+.rMainDescription {
+    margin-left: 25px;
+    margin-top: 10px;
+    color: #303030;
+    font-size: 15px;
+}
+
+.hide {
+    display: none;
+}
+
+.rCardTitle {
+    margin-left: 25px;
+    font-size: 18px;
+    margin-bottom: 0px;
+}
+
+.rCardDescription {
+    margin-top: 5px;
+    margin-left: 25px;
+    color: #797979;
+    font-size: 15px;
+}
+
+.rCard1Demo {
+    border: none;
+    background-color: #ffff;
+    width: 20px;
+    font-size: 18px;
+    transform: rotate(90deg);
+    position: absolute;
+     position: absolute;
+    top: 35%;
+    right: 15px;   
+}
+
+.rCard1Demo:hover, .rCardDescription:hover, .rCardTitle:hover, .rCardImage:hover {
+    cursor: pointer;
+    opacity: .7;
+}
+
+.rProjectButton {
+    margin-right: 15px;
+    margin-bottom: 10px;
+    border: none;
+    background-color: #063f52;
+    color: #ffff;
+    font-size: 15px;
+    border-radius: 8px;
+    padding: 3px 10px;
+}
+
+.rProjectButton:hover {
+    cursor: pointer;
+    opacity: .7;
+}
+
+.rFooter {
+    display: flex;
+    height: 95px;
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.bricons {
+    height: 75px
+}
+
+.brName {
+    color: #303030;
+    font-size: 18px;
+    margin-bottom: 0px;
+}
+
+.brEmail {
+    color: #797979;
+    font-size: 18px;
+    margin-top: 0px;
+}
+
+.brfootmiddle {
+    margin-left: 435px;
+    margin-right: 435px;
+    color: #797979;
+    font-size: 15px;
+}

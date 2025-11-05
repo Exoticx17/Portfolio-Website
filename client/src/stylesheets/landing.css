@@ -1,0 +1,116 @@
+.lNavbar {
+    display: flex;
+    align-items: center;
+}
+
+.nbName {
+    font-size: 22px;
+    font-weight: bold;
+    color: #156c8a;
+    margin-left: 150px;
+}
+
+.nbPitch {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 575px;
+}
+
+.nbResume {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 50px;
+}
+
+.nbProjects {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 50px;
+}
+
+.nbContactButton {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 375px;
+    height: 40px;
+    width: 150px;
+    border: 2px solid #156c8a;
+    border-radius: 8px;
+    background-color: #ffff;
+}
+
+.nbName:hover, .nbPitch:hover, .nbResume:hover, .nbProjects:hover, .nbContactButton:hover {
+    opacity: .7;
+    cursor: pointer;
+}
+
+.bottomLeftInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.blhello {
+    margin-top: 185px;
+    margin-left: 150px;
+    font-size: 50px;
+    font-weight: normal;
+}
+
+.blName {
+    margin-top: -55px;
+    margin-left: 150px;
+    font-size: 65px;
+    font-weight: bold;
+}
+
+.blAspire {
+    margin-top: -40px;
+    margin-left: 150px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #156c8a;
+}
+
+.blInfo {
+    margin-top: 5px;
+    margin-left: 150px;
+    font-size: 28px;
+    font-weight: normal;
+    color: #303030;
+}
+
+.blContactButton {
+    margin-top: 125px;
+    margin-left: 150px;
+    background-color: #156c8a;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    width: 175px;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+}
+
+.blContactButton:hover {
+    opacity: .7;
+    cursor: pointer;
+}
+
+.bFlex {
+    display: flex;
+}
+
+.bMePic {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: 775px;  
+  max-height: 750px;  
+  object-fit: contain;  
+  z-index: 1;
+}

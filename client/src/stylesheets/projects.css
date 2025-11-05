@@ -1,0 +1,303 @@
+.pNavbar {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid black;
+}
+
+.pnbName {
+    font-size: 22px;
+    font-weight: bold;
+    color: #156c8a;
+    margin-left: 150px;
+}
+
+.pnbPitch {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 575px;
+}
+
+.pnbResume {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 50px;
+}
+
+.pnbProjects {
+    font-size: 22px;
+    height: 33px;
+    width: 95px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: #bfe7f5;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 50px;
+    color: #063f52;
+    border: none;
+    border-radius: 4px;
+}
+
+.pnbContactButton {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 375px;
+    height: 40px;
+    width: 150px;
+    border: 2px solid #156c8a;
+    border-radius: 8px;
+    background-color: #ffff;
+}
+
+.pnbName:hover, .pnbPitch:hover, .pnbResume:hover, .pnbProjects:hover, .pnbContactButton:hover {
+    opacity: .7;
+    cursor: pointer;
+}
+
+.ptopInfo {
+    display: flex;
+}
+
+.pExplore {
+    display: flex;
+    align-items: center;
+    margin-left: 75px;
+    margin-top: 100px;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.pDescription {
+    margin-left: 75px;
+    margin-top: 0px;
+    font-weight: normal;
+    font-size: 20px;
+    color: #303030;
+}
+
+.pFileVector {
+    height: 50px;
+    margin-left: 25px;
+}
+
+.pTopics {
+    margin-left: 75px;
+    margin-top: 50px;
+}
+
+.pITopics {
+    margin-right: 15px;
+    font-size: 18px;
+    border: none;
+    background-color: #ffff;
+    color: #303030;
+    font-weight: bold;
+}
+
+.pBITopics {
+    margin-right: 15px;
+    font-size: 18px;
+    border: none;
+    background-color: #ffff;
+    background-color: #0e5973;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 3px;
+    color: #ffff;
+    font-weight: bold;
+}
+
+.pITopics:hover {
+    opacity: .7;
+    cursor: pointer;
+}
+
+.pMePic {
+    margin-top: 29px;
+    height: 330px;
+    right: 0;
+    position: absolute;
+}
+
+.bottomInfo {
+    background-color: #f2f2f2;
+    min-height: 450px;
+    padding-top: 5px;
+    margin-top: 15px;
+}
+
+.projectItems {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: -25px;
+}
+
+.pProjects {
+    color: #303030;
+    font-size: 18px;
+    margin-left: 75px;
+    margin-top: 15px;
+}
+
+.pTopicCard {
+    min-height: 400px;
+    width: 315px;
+    margin-left: 55px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 8px; 
+    border: none;
+    margin-bottom: 35px;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.pSternTopicCard {
+    height: 400px;
+    width: 315px;
+    margin-left: 55px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 8px; 
+    border: none;
+    margin-bottom: 35px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.pCardImage {
+    margin-left: 20px;
+    width: 275px;
+    height: 185px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+.pCardTitle {
+    margin-left: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 5px;
+    color: #181818;
+    margin-bottom: 5px;  
+}
+
+.pCardDown {
+    border: none;
+    background-color: #ffff;
+    width: 20px;
+    position: absolute;
+    right: 25px;
+    margin-top: 5px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    transform: rotate(90deg);
+}
+
+.pCardDown:hover {
+    cursor: pointer;
+    opacity: .7;
+}
+
+.pCardTopic {
+    margin-left: 20px;
+    margin-top: 0px;
+    background-color: #bfe7f5;
+    font-size: 13px;
+    font-weight: bold;
+    color: #063f52;
+    height: 20px;
+    padding: 1px 5px;
+    display: inline-block;
+    border-radius: 4px;
+    margin-bottom: 0px;
+}
+
+.pCardDescription {
+    color: #797979;
+    margin-left: 20px;
+    font-weight: 500;
+    margin-top: 5px;
+    padding-right: 20px;
+    min-height: 89px;
+}
+
+.pSternCardDescription {
+    color: #797979;
+    margin-left: 20px;
+    font-weight: 500;
+    margin-top: 5px;
+    padding-right: 20px;
+    overflow: hidden;
+    height: 89px;
+}
+
+.pCard1Demo {
+    height: 30px;
+    width: 125px;
+    margin-left: 20px;
+    background-color: #bfe7f5;
+    color: #063f52;
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    position: relative;
+}
+
+.pCard2Demo {
+    height: 30px;
+    width: 125px;
+    margin-left: 20px;
+    background-color: #063f52;
+    color: #ffff;
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    position: relative;
+}
+
+.pCard1Demo:hover, .pCard2Demo:hover {
+    opacity: .7;
+    cursor: pointer;
+}
+
+.pFooter {
+    display: flex;
+    height: 95px;
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.bpicons {
+    height: 75px
+}
+
+.bpName {
+    color: #303030;
+    font-size: 18px;
+    margin-bottom: 0px;
+}
+
+.bpEmail {
+    color: #797979;
+    font-size: 18px;
+    margin-top: 0px;
+}
+
+.bpfootmiddle {
+    margin-left: 435px;
+    margin-right: 435px;
+    color: #797979;
+    font-size: 15px;
+}

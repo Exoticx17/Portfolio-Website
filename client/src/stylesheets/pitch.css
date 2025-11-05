@@ -1,0 +1,220 @@
+.piNavbar {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid black;
+}
+
+.pinbName {
+    font-size: 22px;
+    font-weight: bold;
+    color: #156c8a;
+    margin-left: 150px;
+}
+
+.pinbPitch {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 575px;
+}
+
+.pinbResume {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 50px;
+}
+
+.pinbProjects {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 50px;
+}
+
+.pinbContactButton {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    margin-left: 375px;
+    height: 40px;
+    width: 150px;
+    border: 2px solid #156c8a;
+    border-radius: 8px;
+    background-color: #ffff;
+}
+
+.pinbName:hover, .pinbPitch:hover, .pinbResume:hover, .pinbProjects:hover, .pinbContactButton:hover {
+    opacity: .7;
+    cursor: pointer;
+}
+
+.piTopInfo {
+    display: flex;
+}
+
+.pitleft {
+    display: flex;
+    flex-direction: column;
+}
+
+.pihomepage {
+    margin-left: 75px;
+    margin-top: 100px;
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 0px;
+}
+
+.pisummarize {
+    margin-left: 75px;
+    margin-top: 25px;
+    font-weight: normal;
+    font-size: 20px;
+    color: #303030;
+}
+
+.pisemiVector {
+    width: 125px;
+    margin-left: 75px;
+    margin-top: 45px;
+}
+
+.piMePic {
+    margin-top: 19px;
+    height: 285px;
+    right: 0;
+    position: absolute;
+}
+
+.piBotInfo {
+    background-color: #f2f2f2;
+    min-height: 400px;
+    padding-top: 5px;
+    margin-top: 0px;
+    padding-bottom: 43px;
+}
+
+.piFooter {
+    display: flex;
+    height: 95px;
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.piricons {
+    height: 75px
+}
+
+.pirName {
+    color: #303030;
+    font-size: 18px;
+    margin-bottom: 0px;
+}
+
+.pirEmail {
+    color: #797979;
+    font-size: 18px;
+    margin-top: 0px;
+}
+
+.pirfootmiddle {
+    margin-left: 435px;
+    margin-right: 435px;
+    color: #797979;
+    font-size: 15px;
+}
+
+.piBoxes {
+    display: flex;
+    flex-direction: column;
+}
+
+.piTopBoxes {
+    display: flex;
+    margin-top: 25px;
+}
+
+.piBotBoxes {
+    display: flex;
+}
+
+.piWhoBox, .piProjectBox, .piResumeBox, .piAspirationsBox {
+    height: 225px;
+    width: 375px;
+    margin-left: 62.5px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 16px; 
+    border: 5px solid #0b5b91;
+    margin-bottom: 35px;
+    position: relative;
+    padding-bottom: 10px;
+    display: flex;
+    padding-right: 15px;
+    background-color: #f6fcff;
+}
+
+.piUserIconImage, .piProjectIconImage, .piResumeIconImage, .piAspirationsIconImage {
+    height: 85px;
+    border-radius: 50px;
+    margin-top: 15px;
+    margin-left: 15px;
+}
+
+.piVertFlex {
+    display: flex;
+    flex-direction: column;
+}
+
+.piBoxTitle {
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 15px;
+    margin-bottom: 0px;
+    margin-top: 25px;
+}
+
+.piBoxDes {
+    font-size: 14px;
+    font-weight: 500;
+    margin-left: 15px;
+    margin-bottom: 0px;
+    color: #797979;
+    height: 185px;
+    width: 275px;
+}
+
+.piProjectBButton, .piResumeBButton, .piAspirationsBButton {
+    border: 1px solid #0b5b91;
+    border-radius: 4px;
+    height: 40px;
+    width: 175px;
+    margin-top: 10px;
+    margin-left: 15px;
+    background-color: #ffff;
+    color: #156c8a;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.piProjectBButton:hover, .piResumeBButton:hover, .piAspirationsBButton:hover {
+    opacity: .7;
+    cursor: pointer;
+}
+
+.piQuickBio {
+    color: #303030;
+    font-size: 18px;
+    margin-left: 75px;
+    margin-top: 15px;
+}
+
+.piBio {
+    color: #797979;
+    font-size: 16px;
+    margin-left: 75px;
+    margin-top: 15px;
+}
